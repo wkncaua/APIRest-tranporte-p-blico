@@ -1,19 +1,3 @@
-# Sistema de Transporte Publico
-
-Trabalho de Implementacao de Software - Universidade do Vale do Rio dos Sinos (UNISINOS)
-
-## Integrantes
-
-- _______________________________________________
-- _______________________________________________
-- _______________________________________________
-
-## Link do video de apresentacao
-
-_______________________________________________
-
----
-
 ## Descricao do problema
 
 O sistema gerencia a operacao de uma empresa de transporte publico. O dominio modelado
